@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Training outputs — don't commit model weights to git
+# Push them to HuggingFace Hub instead
+outputs/
+checkpoints/
+runs/
+
+# Data generated during training
+outputs/sl_cai_data.json
+outputs/rlaif_preferences.json
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Environment
+.env
+*.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Weights & Biases
+wandb/
+
+# Logs
+*.log
+logs/

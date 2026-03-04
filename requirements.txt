@@ -1,0 +1,43 @@
+# Constitutional AI Pipeline — Dependencies
+# Last updated: March 2026
+# Maintained by: ZAKKY8 (github.com/zakky8)
+# Python 3.10+ required
+
+# ─── Core Training Stack ────────────────────────────────────────────────────
+torch>=2.2.0
+transformers>=5.2.0        # v5 major release — breaking changes from v4; test compatibility
+trl>=0.29.0                # 0.29+ required: stable GRPOConfig, updated GRPOTrainer API
+peft>=0.18.0               # 0.18+ includes DoRA, improved LoRA features
+accelerate>=1.12.0         # v1.x major release — improved FSDP2, ND-parallelism support
+bitsandbytes>=0.49.0       # 0.49+ improved multi-platform & Windows support (QLoRA)
+datasets>=2.18.0
+tokenizers>=0.19.0
+
+# ─── Evaluation ─────────────────────────────────────────────────────────────
+evaluate>=0.4.1
+rouge-score>=0.1.2
+sacrebleu>=2.4.0
+
+# ─── Utilities ──────────────────────────────────────────────────────────────
+numpy>=1.26.0
+pandas>=2.2.0
+tqdm>=4.66.0
+pyyaml>=6.0.1
+rich>=13.7.0               # pretty console output
+huggingface_hub>=1.5.0     # v1.x major release — updated Hub API and CLI
+sentencepiece>=0.2.0       # tokenizer support for some models
+
+# ─── Optional: Faster Training ──────────────────────────────────────────────
+# flash-attn>=2.5.0        # FlashAttention-2 (requires CUDA 11.8+, compile from source)
+# unsloth                  # 2x faster training (see unsloth docs for install)
+
+# ─── Optional: RLAIF with local judge ───────────────────────────────────────
+# openai>=1.30.0           # if using GPT-4o as AI judge (requires API key)
+# anthropic>=0.28.0        # if using Claude as AI judge (requires API key)
+# ollama                   # if running local Qwen 72B judge via Ollama (free)
+
+# ─── Development ────────────────────────────────────────────────────────────
+jupyter>=1.0.0
+ipywidgets>=8.1.0
+matplotlib>=3.8.0
+seaborn>=0.13.0
